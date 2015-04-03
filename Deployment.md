@@ -18,6 +18,13 @@ Pushing non-master branch from Git to Heroku. (Forces a build, only master branc
 
 ## Deploying to Heroku from Wercker
 
+(under development - this is what I think needs to happen)
+
+* Generate ssh key in wercker
+* Add wercker ssh key to heroku
+* Set environment variables in wercker (see heroku deploy step in references for variables)
+* Run it and see what fails
+
 
 ### References:
 [Heroku Deploying from Git](https://devcenter.heroku.com/articles/git)
