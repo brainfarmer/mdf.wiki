@@ -24,7 +24,7 @@ Pushing non-master branch from Git to Heroku. (Forces a build, only master branc
 
 [Heroku buildpack for Elixir](https://github.com/hashnuke/heroku-buildpack-elixir)
 
-[Wercker heroku deploy step source on Github)[wercker/step-heroku-deploy]
+[Wercker heroku deploy step source on Github](wercker/step-heroku-deploy)
 
 
 
