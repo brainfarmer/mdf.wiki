@@ -16,10 +16,15 @@ Pushing non-master branch from Git to Heroku. (Forces a build, only master branc
 
 `$ git push heroku <branch name>:master`
 
+## Deploying to Heroku from Wercker
+
+
 ### References:
 [Heroku Deploying from Git](https://devcenter.heroku.com/articles/git)
 
 [Heroku buildpack for Elixir](https://github.com/hashnuke/heroku-buildpack-elixir)
+
+[Wercker heroku deploy step source on Github)[wercker/step-heroku-deploy]
 
 
 
