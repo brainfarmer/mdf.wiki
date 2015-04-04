@@ -16,9 +16,27 @@ Pushing non-master branch from Git to Heroku. (Forces a build, only master branc
 
 `$ git push heroku <branch name>:master`
 
+## Deploying to Heroku from Travis
+
+Install the Heroku and Travis CLI's if you haven't done so already.
+
+For a minimal Heroku deployment configuration add these lines to `.travis.yml`
+````
+deploy:
+  provider: heroku
+  api_key: "YOUR API KEY"
+````
+
+You can retrieve your api key by running heroku auth:token. It is recommended to encrypt that key. Assuming you have the Heroku and Travis CI command line clients installed, you can do it like this:
+````
+travis encrypt $(heroku auth:token) --add deploy.api_key
+````
+
+See `.travis.yml` and reference links below for further information on deploying to Heroku from Travis CI.
+
 ## Deploying to Heroku from Wercker
 
-(under development - this is what I think needs to happen)
+(under development - This is not working at this time)
 
 * Generate ssh key in wercker
 * Add wercker ssh key to heroku
@@ -32,6 +50,10 @@ Pushing non-master branch from Git to Heroku. (Forces a build, only master branc
 [Heroku buildpack for Elixir](https://github.com/hashnuke/heroku-buildpack-elixir)
 
 [Wercker heroku deploy step source on Github](wercker/step-heroku-deploy)
+
+[Travis CLI](https://github.com/travis-ci/travis.rb#readme)
+
+[Travis CI Heroku Deployment](http://docs.travis-ci.com/user/deployment/heroku/)
 
 
 
